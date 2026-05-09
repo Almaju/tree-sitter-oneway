@@ -1,0 +1,51 @@
+================
+Empty file
+================
+
+---
+
+(source_file)
+
+================
+Use declaration
+================
+
+use io
+
+---
+
+(source_file
+  (use_declaration
+    path: (module_path
+      (identifier))))
+
+================
+Newtype
+================
+
+type TaskId = Int
+
+---
+
+(source_file
+  (newtype_declaration
+    name: (type_identifier)
+    type: (type_identifier)))
+
+================
+Simple function
+================
+
+fn double(Int) -> Int {
+  42
+}
+
+---
+
+(source_file
+  (function_declaration
+    name: (identifier)
+    (type_identifier)
+    return_type: (type_identifier)
+    body: (block
+      (integer_literal))))
